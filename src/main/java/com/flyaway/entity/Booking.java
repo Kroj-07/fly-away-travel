@@ -29,16 +29,25 @@ public class Booking {
     @Column(nullable = false)
     private LocalDateTime bookingDate;
 
+    @Column(nullable = false)
+    private LocalDateTime estDepartureTime;
+
+    @Column(nullable = false)
+    private LocalDateTime estArrivalTime;
+
     public Booking() {}
 
     public Booking(String flightId, String flightNumber, String customerId,
-                   String customerFirstName, String customerLastName, LocalDateTime bookingDate) {
+                   String customerFirstName, String customerLastName, LocalDateTime bookingDate,
+                   LocalDateTime estDepartureTime, LocalDateTime estArrivalTime ) {
         this.flightId = flightId;
         this.flightNumber = flightNumber;
         this.customerId = customerId;
         this.customerFirstName = customerFirstName;
         this.customerLastName = customerLastName;
         this.bookingDate = bookingDate;
+        this.estDepartureTime= estDepartureTime;
+        this.estArrivalTime= estArrivalTime;
     }
 
     public String getId() { return id; }
@@ -61,4 +70,10 @@ public class Booking {
 
     public LocalDateTime getBookingDate() { return bookingDate; }
     public void setBookingDate(LocalDateTime bookingDate) { this.bookingDate = bookingDate; }
+
+    public LocalDateTime getEstDepartureTime() { return estDepartureTime; }
+    public void setEstDepartureTime(LocalDateTime estDepartureTime) { this.estDepartureTime = estDepartureTime; }
+
+    public LocalDateTime getEstArrivalTime() { return estArrivalTime; }
+    public void setEstArrivalTime(LocalDateTime estArrivalTime) { this.estArrivalTime = estArrivalTime; }
 }

@@ -56,7 +56,7 @@ public class FlightController {
 
     @PostMapping("/create-many")
     public ResponseEntity<NewFlightManyResponseDTO> createMany(@RequestBody NewFlightManyRequestDTO requestDTO) {
-        List<Flight> flights = flightService.createManyFlights(requestDTO.getFlights());
+        List<Flight> flights = flightService.createManyFlights(requestDTO.getInputs());
         List<String> ids = new ArrayList<>();
         for (Flight f : flights) {
             ids.add(f.getId());

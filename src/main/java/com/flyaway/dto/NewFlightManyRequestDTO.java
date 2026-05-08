@@ -3,10 +3,10 @@ package com.flyaway.dto;
 import java.util.List;
 
 public class NewFlightManyRequestDTO {
-    private List<NewFlightRequestDTO> flights;
+    private List<NewFlightRequestDTO> inputs;
 
     public NewFlightManyRequestDTO() {}
 
-    public List<NewFlightRequestDTO> getFlights() { return flights; }
-    public void setFlights(List<NewFlightRequestDTO> flights) { this.flights = flights; }
+    public List<NewFlightRequestDTO> getInputs() { return inputs; }
+    public void setInputs(List<NewFlightRequestDTO> inputs) { this.inputs = inputs; }
 }

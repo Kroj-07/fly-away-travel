@@ -1,0 +1,14 @@
+## Cómo ejecutar
+
+1. Abrir en IntelliJ
+2. Correr FlyAwayTravelApplication.java
+3. API disponible en http://localhost:8080
+
+## Testeo
+
+java -jar week07-tester.jar test -u http://localhost:8080 -n
+
+## Nota: Email de confirmación
+
+El archivo flight_booking_email_{id}.txt se crea en la misma carpeta donde se ejecuta la API.
+Si el tester no lo encuentra, mover el archivo a la carpeta del tester.

@@ -31,8 +31,7 @@ public class BookingController {
             return ResponseEntity.status(HttpStatus.UNAUTHORIZED).build();
         }
         Booking booking = bookingService.bookFlight(requestDTO.getFlightId(), userId);
-        return ResponseEntity.status(HttpStatus.CREATED)
-                .body(new NewIdDTO(booking.getId()));
+        return ResponseEntity.ok(new NewIdDTO(booking.getId()));
     }
 
     // GET /flight/book/{id}
